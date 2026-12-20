@@ -1,5 +1,7 @@
 # What can a packet capture reveal about HTTPS?
 
+[Read the full PKI report](report.md)
+
 I served the same page over HTTP and HTTPS on a local Windows machine. Wireshark showed the full HTTP request, including the query string. In the HTTPS trace, the hostname was still visible, but the path and query were encrypted.
 
 ## Capture comparison
@@ -22,6 +24,4 @@ The version choice matters. A TLS 1.3 trace would hide the certificate message f
 ---
 
 Yuchen Wang · Security & Privacy Lab 1 · University of Chicago · Summer 2026  
-[Course assignment](https://noise-lab.net/security-course/assignments/pki/) · This project summary was adapted from my lab report with AI assistance. The original submission remains private.
-
-**Other labs** · [OAuth 2.0](https://github.com/wyuchen1217/oauth-drive-api) · [DNS privacy](https://github.com/wyuchen1217/dns-over-https-privacy) · [Content ID](https://github.com/wyuchen1217/youtube-content-id-study)
+[Course assignment](https://noise-lab.net/security-course/assignments/pki/) · This project summary was adapted from my lab report with AI assistance. Raw captures and local key material are excluded.
